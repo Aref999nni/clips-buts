@@ -1,0 +1,7 @@
+Transcription déjà faite : telechargements/JOQCRIdEcKs.transcription-small.json
+Écoute des rires et applaudissements (PANNs)...
+Checkpoint path: C:\Users\Bonjour/panns_data/Cnn14_DecisionLevelMax.pth
+Using CPU.
+pics de rires : [('0:28', 0.33), ('0:45', 0.36), ('4:56', 0.32), ('5:23', 0.35), ('5:32', 0.35), ('7:57', 0.27), ('9:36', 0.37)]
+rires : 65 s
+   IA : morceau 1/3 (00:01 - 03:58)...

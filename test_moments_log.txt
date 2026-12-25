@@ -1,0 +1,21 @@
+Transcription déjà faite : telechargements/JOQCRIdEcKs.transcription-small.json
+Choix des 5 meilleurs moments par l'IA (qwen3:4b)...
+   IA : morceau 1/3 (00:01 - 03:58)...
+   Ollama n'était pas lancé : démarrage...
+   IA : morceau 2/3 (03:19 - 07:18)...
+   IA : morceau 3/3 (06:39 - 09:37)...
+Moment 1 : 00:00.9 -> 00:17.9 (17 s), note 9/10 : « 150e match pour Bayern »
+   Début de l'histoire avec un chiffre étonnant et un contexte historique unique, parfait pour attirer l'attention des fans de football.
+   -> test_moments\moment_01_00m00s9.mp4 (1 plans, image entière 61 % du temps)
+Moment 2 : 03:04.5 -> 03:22.0 (18 s), note 10/10 : « 2 buts grâce à toi »
+   Révélation claire et punchline directe sur l'impact du joueur sur les buts, très viral pour les supporters.
+   -> test_moments\moment_02_03m04s5.mp4 (2 plans, image entière 0 % du temps)
+Moment 3 : 05:59.0 -> 06:16.0 (17 s), note 9/10 : « Perte de fluidité après 15 min »
+   Analyse précise de la dégradation du jeu après 15 minutes, avec un équilibre entre émotion et réflexion stratégique, très engageant pour les fans.
+   -> test_moments\moment_03_05m59s0.mp4 (1 plans, image entière 80 % du temps)
+Moment 4 : 07:00.8 -> 07:17.1 (16 s), note 10/10 : « Pénalité bien méritée »
+   Révélation sur la pénalité bien méritée, moment émotionnel et polémique qui pourrait générer des débats et des partages sur les réseaux sociaux.
+   -> test_moments\moment_04_07m00s8.mp4 (2 plans, image entière 73 % du temps)
+Moment 5 : 09:18.2 -> 09:37.9 (20 s), note 10/10 : « Les vidéos de troll »
+   Une réaction drôle et surprenante avec des vidéos de troll en ligne, très partagable et viral sur TikTok/Reels.
+   -> test_moments\moment_05_09m18s2.mp4 (10 plans, image entière 13 % du temps)

@@ -1,0 +1,519 @@
+[
+  {
+    "but": 92.0,
+    "fichier": "test_osasuna\\but_01_01m32s0.mp4",
+    "duree": 19.8,
+    "morceaux": [
+      {
+        "debut": 81.12,
+        "fin": 100.92,
+        "nom": "action"
+      }
+    ],
+    "plans": [
+      {
+        "debut": 69.0,
+        "fin": 72.44,
+        "type": "jeu"
+      },
+      {
+        "debut": 72.44,
+        "fin": 74.44,
+        "type": "jeu"
+      },
+      {
+        "debut": 74.44,
+        "fin": 75.92,
+        "type": "public"
+      },
+      {
+        "debut": 75.92,
+        "fin": 80.92,
+        "type": "jeu"
+      },
+      {
+        "debut": 80.92,
+        "fin": 87.36,
+        "type": "jeu"
+      },
+      {
+        "debut": 87.36,
+        "fin": 92.48,
+        "type": "jeu"
+      },
+      {
+        "debut": 92.48,
+        "fin": 95.44,
+        "type": "public"
+      },
+      {
+        "debut": 95.44,
+        "fin": 100.92,
+        "type": "gros_plan"
+      },
+      {
+        "debut": 100.92,
+        "fin": 104.8,
+        "type": "public"
+      },
+      {
+        "debut": 104.8,
+        "fin": 117.8,
+        "type": "public"
+      },
+      {
+        "debut": 117.8,
+        "fin": 121.4,
+        "type": "public"
+      },
+      {
+        "debut": 121.4,
+        "fin": 121.72,
+        "type": "transition"
+      },
+      {
+        "debut": 121.72,
+        "fin": 132.96,
+        "type": "jeu"
+      },
+      {
+        "debut": 132.96,
+        "fin": 137.64,
+        "type": "public"
+      },
+      {
+        "debut": 137.64,
+        "fin": 140.48,
+        "type": "public"
+      },
+      {
+        "debut": 140.48,
+        "fin": 147.68,
+        "type": "jeu"
+      },
+      {
+        "debut": 147.68,
+        "fin": 148.72,
+        "type": "public"
+      },
+      {
+        "debut": 148.72,
+        "fin": 149.28,
+        "type": "jeu"
+      },
+      {
+        "debut": 149.28,
+        "fin": 150.16,
+        "type": "jeu"
+      },
+      {
+        "debut": 150.16,
+        "fin": 150.48,
+        "type": "transition"
+      },
+      {
+        "debut": 150.48,
+        "fin": 152.36,
+        "type": "gros_plan"
+      },
+      {
+        "debut": 152.36,
+        "fin": 157.04,
+        "type": "jeu"
+      }
+    ],
+    "raisons": [
+      "début : on saute le plan jeu 75.9-80.9",
+      "début : au début du plan de jeu (80.9)",
+      "fin : sur le changement de plan à 100.9",
+      "ralenti : aucun plan ne remontre le but"
+    ]
+  },
+  {
+    "but": 291.0,
+    "fichier": "test_osasuna\\but_02_04m51s0.mp4",
+    "duree": 21.2,
+    "morceaux": [
+      {
+        "debut": 279.0,
+        "fin": 300.2,
+        "nom": "action"
+      }
+    ],
+    "plans": [
+      {
+        "debut": 268.0,
+        "fin": 271.28,
+        "type": "jeu"
+      },
+      {
+        "debut": 271.28,
+        "fin": 292.0,
+        "type": "jeu"
+      },
+      {
+        "debut": 292.0,
+        "fin": 294.08,
+        "type": "public"
+      },
+      {
+        "debut": 294.08,
+        "fin": 295.28,
+        "type": "gros_plan"
+      },
+      {
+        "debut": 295.28,
+        "fin": 296.92,
+        "type": "public"
+      },
+      {
+        "debut": 296.92,
+        "fin": 300.2,
+        "type": "public"
+      },
+      {
+        "debut": 300.2,
+        "fin": 314.12,
+        "type": "jeu"
+      },
+      {
+        "debut": 314.12,
+        "fin": 325.56,
+        "type": "gros_plan"
+      },
+      {
+        "debut": 325.56,
+        "fin": 329.56,
+        "type": "jeu"
+      },
+      {
+        "debut": 329.56,
+        "fin": 332.92,
+        "type": "public"
+      },
+      {
+        "debut": 332.92,
+        "fin": 341.32,
+        "type": "jeu"
+      },
+      {
+        "debut": 341.32,
+        "fin": 342.4,
+        "type": "public"
+      },
+      {
+        "debut": 342.4,
+        "fin": 343.28,
+        "type": "public"
+      },
+      {
+        "debut": 343.28,
+        "fin": 345.4,
+        "type": "gros_plan"
+      },
+      {
+        "debut": 345.4,
+        "fin": 345.72,
+        "type": "transition"
+      },
+      {
+        "debut": 345.72,
+        "fin": 352.32,
+        "type": "jeu"
+      },
+      {
+        "debut": 352.32,
+        "fin": 356.04,
+        "type": "gros_plan"
+      }
+    ],
+    "raisons": [
+      "début : au milieu d'un long plan de jeu (279.0)",
+      "fin : le jeu reprend à 300.2, on s'arrête avant",
+      "ralenti : aucun plan ne remontre le but"
+    ]
+  },
+  {
+    "but": 435.0,
+    "fichier": "test_osasuna\\but_03_07m15s0.mp4",
+    "duree": 26.48,
+    "morceaux": [
+      {
+        "debut": 420.15999999999997,
+        "fin": 446.64,
+        "nom": "action"
+      }
+    ],
+    "plans": [
+      {
+        "debut": 412.0,
+        "fin": 412.44,
+        "type": "public"
+      },
+      {
+        "debut": 412.44,
+        "fin": 412.84,
+        "type": "gros_plan"
+      },
+      {
+        "debut": 412.84,
+        "fin": 419.96,
+        "type": "jeu"
+      },
+      {
+        "debut": 419.96,
+        "fin": 435.92,
+        "type": "jeu"
+      },
+      {
+        "debut": 435.92,
+        "fin": 438.2,
+        "type": "jeu"
+      },
+      {
+        "debut": 438.2,
+        "fin": 440.76,
+        "type": "public"
+      },
+      {
+        "debut": 440.76,
+        "fin": 444.8,
+        "type": "public"
+      },
+      {
+        "debut": 444.8,
+        "fin": 446.64,
+        "type": "public"
+      },
+      {
+        "debut": 446.64,
+        "fin": 462.6,
+        "type": "jeu"
+      },
+      {
+        "debut": 462.6,
+        "fin": 469.76,
+        "type": "jeu"
+      },
+      {
+        "debut": 469.76,
+        "fin": 476.52,
+        "type": "gros_plan"
+      },
+      {
+        "debut": 476.52,
+        "fin": 479.88,
+        "type": "public"
+      },
+      {
+        "debut": 479.88,
+        "fin": 487.08,
+        "type": "jeu"
+      },
+      {
+        "debut": 487.08,
+        "fin": 490.68,
+        "type": "public"
+      },
+      {
+        "debut": 490.68,
+        "fin": 491.64,
+        "type": "public"
+      },
+      {
+        "debut": 491.64,
+        "fin": 492.36,
+        "type": "public"
+      },
+      {
+        "debut": 492.36,
+        "fin": 498.72,
+        "type": "jeu"
+      },
+      {
+        "debut": 498.72,
+        "fin": 500.04,
+        "type": "jeu"
+      }
+    ],
+    "raisons": [
+      "début : au début du plan de jeu (420.0)",
+      "fin : le jeu reprend à 446.6, on s'arrête avant",
+      "ralenti : aucun plan ne remontre le but"
+    ]
+  },
+  {
+    "but": 475.5,
+    "fichier": "test_osasuna\\but_04_07m55s5.mp4",
+    "duree": 17.08,
+    "morceaux": [
+      {
+        "debut": 462.8,
+        "fin": 479.88,
+        "nom": "action"
+      }
+    ],
+    "plans": [
+      {
+        "debut": 452.48,
+        "fin": 462.6,
+        "type": "jeu"
+      },
+      {
+        "debut": 462.6,
+        "fin": 469.76,
+        "type": "jeu"
+      },
+      {
+        "debut": 469.76,
+        "fin": 476.52,
+        "type": "gros_plan"
+      },
+      {
+        "debut": 476.52,
+        "fin": 479.88,
+        "type": "public"
+      },
+      {
+        "debut": 479.88,
+        "fin": 487.08,
+        "type": "jeu"
+      },
+      {
+        "debut": 487.08,
+        "fin": 490.68,
+        "type": "public"
+      },
+      {
+        "debut": 490.68,
+        "fin": 491.64,
+        "type": "public"
+      },
+      {
+        "debut": 491.64,
+        "fin": 492.36,
+        "type": "public"
+      },
+      {
+        "debut": 492.36,
+        "fin": 498.72,
+        "type": "jeu"
+      },
+      {
+        "debut": 498.72,
+        "fin": 505.08,
+        "type": "jeu"
+      },
+      {
+        "debut": 505.08,
+        "fin": 510.0,
+        "type": "public"
+      },
+      {
+        "debut": 510.0,
+        "fin": 522.4,
+        "type": "jeu"
+      },
+      {
+        "debut": 522.4,
+        "fin": 525.16,
+        "type": "public"
+      },
+      {
+        "debut": 525.16,
+        "fin": 536.72,
+        "type": "jeu"
+      },
+      {
+        "debut": 536.72,
+        "fin": 540.12,
+        "type": "jeu"
+      },
+      {
+        "debut": 540.12,
+        "fin": 540.52,
+        "type": "transition"
+      }
+    ],
+    "raisons": [
+      "début : au début du plan de jeu (462.6)",
+      "fin : le jeu reprend à 479.9, on s'arrête avant",
+      "ralenti : aucun plan ne remontre le but"
+    ]
+  },
+  {
+    "but": 536.0,
+    "fichier": "test_osasuna\\but_05_08m56s0.mp4",
+    "duree": 18.16,
+    "morceaux": [
+      {
+        "debut": 525.36,
+        "fin": 543.52,
+        "nom": "action"
+      }
+    ],
+    "plans": [
+      {
+        "debut": 513.0,
+        "fin": 522.4,
+        "type": "jeu"
+      },
+      {
+        "debut": 522.4,
+        "fin": 525.16,
+        "type": "public"
+      },
+      {
+        "debut": 525.16,
+        "fin": 536.72,
+        "type": "jeu"
+      },
+      {
+        "debut": 536.72,
+        "fin": 540.12,
+        "type": "jeu"
+      },
+      {
+        "debut": 540.12,
+        "fin": 541.88,
+        "type": "public"
+      },
+      {
+        "debut": 541.88,
+        "fin": 543.52,
+        "type": "gros_plan"
+      },
+      {
+        "debut": 543.52,
+        "fin": 551.0,
+        "type": "jeu"
+      },
+      {
+        "debut": 551.0,
+        "fin": 554.16,
+        "type": "gros_plan"
+      },
+      {
+        "debut": 554.16,
+        "fin": 557.24,
+        "type": "jeu"
+      },
+      {
+        "debut": 557.24,
+        "fin": 557.76,
+        "type": "public"
+      },
+      {
+        "debut": 557.76,
+        "fin": 561.76,
+        "type": "public"
+      }
+    ],
+    "raisons": [
+      "début : on saute le plan public 522.4-525.2",
+      "début : au début du plan de jeu (525.2)",
+      "fin : le jeu reprend à 543.5, on s'arrête avant",
+      "ralenti : aucun plan ne remontre le but"
+    ]
+  }
+]

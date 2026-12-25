@@ -1,0 +1,32 @@
+Transcription (Whisper small, sur le processeur)...
+C:\Users\Bonjour\anaconda3\envs\clips-buts\Lib\site-packages\huggingface_hub\file_download.py:153: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\Bonjour\.cache\huggingface\hub. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+C:\Users\Bonjour\anaconda3\envs\clips-buts\Lib\site-packages\huggingface_hub\file_download.py:153: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\Bonjour\.cache\huggingface\hub\models--Systran--faster-whisper-small. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+   ... 1.8 min transcrites
+   ... 3.4 min transcrites
+   ... 4.8 min transcrites
+   ... 6.2 min transcrites
+   ... 7.2 min transcrites
+   ... 8.7 min transcrites
+   ... 9.6 min transcrites
+   144 phrases, langue : en
+1.1 150th game for Bayern Munich, only the third player ever in the Champions League history to do that.
+7.2 So you're in the company of Ika Kazilias and Xavi, that's not bad, company is it?
+13.1 It's not bad, it's not bad. You have to sleep well, eat well to reach this.
+17.8 In my age, normally you need a wheelchair.
+23.0 So I'm going to give you this microphone and then prepare yourself for some really, really tough questions.
+30.9 Thomas, welcome. Do you hear us? Yeah, I hear you. Thank you. Are you feeling like an old man?
+36.1 No, no today. I felt very good, but
+41.4 Jermaine is listening is listening the tactics for the next game
+48.6 I felt quite
+57.8 It's coming later. No, I felt quite good, but in the end I'm not satisfied with this draw.
+64.0 But that's Real Madrid. You know it, you saw it, you saw it twice against City,
+69.8 you saw it the last years, you see it in every game, so you have to be careful in every minute.
+75.8 Yeah, Tony, what's this?
+77.9 Tony Gross is laughing, but he knows, he knows it's always the same. So I'm not happy today, but
+84.0 it was okay. Thomas this is Terry. I wanted to ask you a question about your
+exit=0 fin=1797549047

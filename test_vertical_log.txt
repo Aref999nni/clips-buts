@@ -1,0 +1,33 @@
+But 1 à 01:32.0 -> test_vertical\but_01_01m32s0.mp4 (19.8 s)
+   ballon vu sur 58/99 échantillons, score TV : recollé en haut
+   action   01:21.1 -> 01:40.9
+   . début : on saute le plan jeu 75.9-80.9
+   . début : au début du plan de jeu (80.9)
+   . fin : sur le changement de plan à 100.9
+   . ralenti : aucun plan ne remontre le but
+But 2 à 04:51.0 -> test_vertical\but_02_04m51s0.mp4 (21.2 s)
+   ballon vu sur 47/106 échantillons, score TV : recollé en haut
+   action   04:39.0 -> 05:00.2
+   . début : au milieu d'un long plan de jeu (279.0)
+   . fin : le jeu reprend à 300.2, on s'arrête avant
+   . ralenti : aucun plan ne remontre le but
+But 3 à 07:15.0 -> test_vertical\but_03_07m15s0.mp4 (26.5 s)
+   ballon vu sur 54/133 échantillons, score TV : recollé en haut
+   action   07:00.2 -> 07:26.6
+   . début : au début du plan de jeu (420.0)
+   . fin : le jeu reprend à 446.6, on s'arrête avant
+   . ralenti : aucun plan ne remontre le but
+But 4 à 07:55.5 -> test_vertical\but_04_07m55s5.mp4 (17.1 s)
+   ballon vu sur 63/86 échantillons, score TV : recollé en haut
+   action   07:42.8 -> 07:59.9
+   . début : au début du plan de jeu (462.6)
+   . fin : le jeu reprend à 479.9, on s'arrête avant
+   . ralenti : aucun plan ne remontre le but
+But 5 à 08:56.0 -> test_vertical\but_05_08m56s0.mp4 (18.2 s)
+   ballon vu sur 58/91 échantillons, score TV : recollé en haut
+   action   08:45.4 -> 09:03.5
+   . début : on saute le plan public 522.4-525.2
+   . début : au début du plan de jeu (525.2)
+   . fin : le jeu reprend à 543.5, on s'arrête avant
+   . ralenti : aucun plan ne remontre le but
+exit=0 duree=360s

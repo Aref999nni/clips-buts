@@ -1,0 +1,70 @@
+Détection automatique des buts
+Lecture du score TV...
+   score 0-0 -> 1-0 à 292 s
+   score 1-0 -> 2-0 à 370 s
+   score 2-0 -> 3-0 à 808 s
+   score 3-0 -> 4-0 à 878 s
+   score 4-0 -> 5-0 à 1093 s
+   13 lectures de texte, score final (5, 0)
+   but 1-0 : 290.0 s (fin du plan de jeu à 290.8 s, pic de son +1.7)
+   but 2-0 : 369.5 s (fin du plan de jeu à 370.3 s, pic de son +1.9)
+   but 3-0 : 805.9 s (fin du plan de jeu à 806.7 s, pic de son +1.5)
+   but 4-0 : 876.0 s (fin du plan de jeu à 876.8 s, pic de son +1.6)
+   but 5-0 : 1092.9 s (fin du plan de jeu à 1093.7 s, pic de son +1.7)
+But 1 à 04:50.0 -> test_messi\but_01_04m50s0.mp4 (20.6 s)
+   ballon vu sur 40/103 échantillons, score TV : recollé en haut
+   action   04:38.0 -> 04:58.6
+   . début : au milieu d'un long plan de jeu (278.0)
+   . fin : le jeu reprend à 298.6, on s'arrête avant
+   . ralenti : aucun plan ne remontre le but
+But 2 à 06:09.5 -> test_messi\but_02_06m09s5.mp4 (16.5 s)
+   ballon vu sur 52/83 échantillons, score TV : recollé en haut
+   action   05:57.5 -> 06:14.0
+   . début : au milieu d'un long plan de jeu (357.5)
+   . fin : le jeu reprend à 374.0, on s'arrête avant
+   . ralenti : aucun plan ne remontre le but
+But 3 à 13:25.9 -> test_messi\but_03_13m25s9.mp4 (28.0 s)
+   ballon vu sur 59/140 échantillons, score TV : recollé en haut
+   action   13:11.6 -> 13:39.6
+   . début : au début du plan de jeu (791.4)
+   . fin : le jeu reprend à 819.6, on s'arrête avant
+   . ralenti : aucun plan ne remontre le but
+But 4 à 14:36.0 -> test_messi\but_04_14m36s0.mp4 (33.2 s)
+   ballon vu sur 94/166 échantillons, score TV : recollé en haut
+   action   14:24.0 -> 14:47.8
+   ralenti  15:31.7 -> 15:41.1
+   . début : au milieu d'un long plan de jeu (864.0)
+   . fin : sur le changement de plan à 887.8
+   . ralenti : 931.5-941.1 (ressemblance 0.88)
+But 5 à 18:12.9 -> test_messi\but_05_18m12s9.mp4 (24.4 s)
+   ballon vu sur 51/122 échantillons, score TV : recollé en haut
+   action   18:00.9 -> 18:25.3
+   . début : au milieu d'un long plan de jeu (1080.9)
+   . fin : sur le changement de plan à 1105.3
+   . ralenti : aucun plan ne remontre le but
+[h264 @ 0000025307b400c0] mmco: unref short failure
+[h264 @ 0000025307b400c0] mmco: unref short failure
+[h264 @ 0000025307b400c0] mmco: unref short failure
+[h264 @ 0000025307b400c0] mmco: unref short failure
+[h264 @ 0000025307b400c0] mmco: unref short failure
+[h264 @ 0000025307b400c0] mmco: unref short failure
+[h264 @ 0000025307b400c0] mmco: unref short failure
+[h264 @ 0000025307b400c0] mmco: unref short failure
+[h264 @ 0000025307b400c0] mmco: unref short failure
+[h264 @ 0000025307b400c0] mmco: unref short failure
+[h264 @ 0000025307b400c0] mmco: unref short failure
+[h264 @ 0000025307b400c0] mmco: unref short failure
+[h264 @ 0000025307b400c0] mmco: unref short failure
+[h264 @ 0000025307b400c0] mmco: unref short failure
+[h264 @ 0000025307b400c0] mmco: unref short failure
+[h264 @ 0000025307b400c0] mmco: unref short failure
+[h264 @ 0000025307b400c0] mmco: unref short failure
+[h264 @ 0000025307b400c0] mmco: unref short failure
+[h264 @ 000002530a327fc0] mmco: unref short failure
+[h264 @ 000002530a327fc0] mmco: unref short failure
+[h264 @ 0000025307b400c0] mmco: unref short failure
+[h264 @ 0000025309f0e440] mmco: unref short failure
+[h264 @ 0000025309f0e440] mmco: unref short failure
+[h264 @ 0000025307b400c0] mmco: unref short failure
+[h264 @ 0000025309b1b540] mmco: unref short failure
+exit=0 fin=1797542390

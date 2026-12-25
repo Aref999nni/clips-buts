@@ -1,0 +1,48 @@
+Détection automatique des buts
+Lecture du score TV...
+   score 0-0 -> 1-0 à 95 s
+   score 1-0 -> 2-0 à 295 s
+   score 2-0 -> 3-0 à 438 s
+   score 3-0 -> 4-0 à 490 s
+   score 4-0 -> 5-0 à 542 s
+   7 lectures de texte, score final (5, 0)
+   but 1-0 : 91.7 s (fin du plan de jeu à 92.5 s, pic de son +1.8)
+   but 2-0 : 291.2 s (fin du plan de jeu à 292.0 s, pic de son +1.9)
+   but 3-0 : 435.1 s (fin du plan de jeu à 435.9 s, pic de son +1.4)
+   but 4-0 : 486.3 s (fin du plan de jeu à 487.1 s, pic de son +1.7)
+   but 5-0 : 535.9 s (fin du plan de jeu à 536.7 s, pic de son +1.9)
+But 1 à 01:31.7 -> test_auto\but_01_01m31s7.mp4 (19.8 s)
+   ballon vu sur 58/99 échantillons, score TV : recollé en haut
+   action   01:21.1 -> 01:40.9
+   . début : on saute le plan jeu 75.9-80.9
+   . début : au début du plan de jeu (80.9)
+   . fin : sur le changement de plan à 100.9
+   . ralenti : aucun plan ne remontre le but
+But 2 à 04:51.2 -> test_auto\but_02_04m51s2.mp4 (21.0 s)
+   ballon vu sur 47/105 échantillons, score TV : recollé en haut
+   action   04:39.2 -> 05:00.2
+   . début : au milieu d'un long plan de jeu (279.2)
+   . fin : le jeu reprend à 300.2, on s'arrête avant
+   . ralenti : aucun plan ne remontre le but
+But 3 à 07:15.1 -> test_auto\but_03_07m15s1.mp4 (26.5 s)
+   ballon vu sur 54/133 échantillons, score TV : recollé en haut
+   action   07:00.2 -> 07:26.6
+   . début : au début du plan de jeu (420.0)
+   . fin : le jeu reprend à 446.6, on s'arrête avant
+   . ralenti : aucun plan ne remontre le but
+But 4 à 08:06.3 -> test_auto\but_04_08m06s3.mp4 (12.3 s)
+   ballon vu sur 16/62 échantillons, score TV : recollé en haut
+   action   08:00.1 -> 08:12.4
+   . début : on saute le plan gros_plan 469.8-476.5
+   . début : on saute le plan public 476.5-479.9
+   . début : au début du plan de jeu (479.9)
+   . fin : le jeu reprend à 492.4, on s'arrête avant
+   . ralenti : aucun plan ne remontre le but
+But 5 à 08:55.9 -> test_auto\but_05_08m55s9.mp4 (18.2 s)
+   ballon vu sur 58/91 échantillons, score TV : recollé en haut
+   action   08:45.4 -> 09:03.5
+   . début : on saute le plan public 522.4-525.2
+   . début : au début du plan de jeu (525.2)
+   . fin : le jeu reprend à 543.5, on s'arrête avant
+   . ralenti : aucun plan ne remontre le but
+exit=0

@@ -1,0 +1,9 @@
+# env conda clips-buts (Python 3.11)
+opencv-python
+numpy
+imageio-ffmpeg
+ultralytics
+rapidocr_onnxruntime
+yt-dlp[default]
+deno
+faster-whisper
